@@ -1,0 +1,84 @@
+{
+  "repo": "Microsoft-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Microsoft Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Microsoft Laptop (9 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "microsoft"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Book 1",
+      "slug": "microsoft-surface-book-1-efi",
+      "title_en": "Microsoft Surface Book 1",
+      "folder": "Microsoft-Surface-Book-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Book 2",
+      "slug": "microsoft-surface-book-2-efi",
+      "title_en": "Microsoft Surface Book 2",
+      "folder": "Microsoft-Surface-Book-2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Go 2",
+      "slug": "microsoft-surface-go-2-efi",
+      "title_en": "Microsoft Surface Go 2",
+      "folder": "Microsoft-Surface-Go-2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Go 3",
+      "slug": "microsoft-surface-go-3-efi",
+      "title_en": "Microsoft Surface Go 3",
+      "folder": "Microsoft-Surface-Go-3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Laptop 1 & 2",
+      "slug": "microsoft-surface-laptop-1-2-efi",
+      "title_en": "Microsoft Surface Laptop 1 & 2",
+      "folder": "Microsoft-Surface-Laptop-1-2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Laptop 3",
+      "slug": "microsoft-surface-laptop-3-efi",
+      "title_en": "Microsoft Surface Laptop 3",
+      "folder": "Microsoft-Surface-Laptop-3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Pro 3",
+      "slug": "microsoft-surface-pro-3-efi",
+      "title_en": "Microsoft Surface Pro 3",
+      "folder": "Microsoft-Surface-Pro-3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Pro 6",
+      "slug": "microsoft-surface-pro-6-efi",
+      "title_en": "Microsoft Surface Pro 6",
+      "folder": "Microsoft-Surface-Pro-6",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Microsoft/Surface Pro 7",
+      "slug": "microsoft-surface-pro-7-efi",
+      "title_en": "Microsoft Surface Pro 7",
+      "folder": "Microsoft-Surface-Pro-7",
+      "version": "1.0.8"
+    }
+  ]
+}
