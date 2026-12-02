@@ -17,15 +17,15 @@
 
 ## Supported Models
 
-- **Microsoft Surface Book 1** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Book-1-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-book-1-efi/)
-- **Microsoft Surface Book 2** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Book-2-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-book-2-efi/)
-- **Microsoft Surface Go 2** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Go-2-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-go-2-efi/)
-- **Microsoft Surface Go 3** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Go-3-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-go-3-efi/)
-- **Microsoft Surface Laptop 1 & 2** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Laptop-1-2-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-laptop-1-2-efi/)
-- **Microsoft Surface Laptop 3** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Laptop-3-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-laptop-3-efi/)
-- **Microsoft Surface Pro 3** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Pro-3-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-pro-3-efi/)
-- **Microsoft Surface Pro 6** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Pro-6-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-pro-6-efi/)
-- **Microsoft Surface Pro 7** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Pro-7-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-pro-7-efi/)
+- **Microsoft Surface Book 1** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Book-1-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-book-1-hackintosh-efi/)
+- **Microsoft Surface Book 2** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Book-2-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-book-2-hackintosh-efi/)
+- **Microsoft Surface Go 2** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Go-2-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-go-2-hackintosh-efi/)
+- **Microsoft Surface Go 3** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Go-3-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-go-3-hackintosh-efi/)
+- **Microsoft Surface Laptop 1 & 2** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Laptop-1-2-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-laptop-1-2-hackintosh-efi/)
+- **Microsoft Surface Laptop 3** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Laptop-3-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-laptop-3-hackintosh-efi/)
+- **Microsoft Surface Pro 3** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Pro-3-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-pro-3-hackintosh-efi/)
+- **Microsoft Surface Pro 6** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Pro-6-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-pro-6-hackintosh-efi/)
+- **Microsoft Surface Pro 7** — [EFI Download](https://github.com/ocboot/Microsoft-Laptop-Hackintosh-EFI/releases/download/latest/Microsoft-Surface-Pro-7-EFI.7z) · [Details](https://ocboot.com/microsoft-surface-pro-7-hackintosh-efi/)
 
 ## Installation Guide
 
